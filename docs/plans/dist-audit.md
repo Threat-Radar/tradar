@@ -1,7 +1,7 @@
 # Plan: `tradar dist`, measuring a Linux distribution release
 
-Status: **draft plan, nothing built yet.** Drafted 2026-12-18 with Claude Code at Paul
-Lambert's request.
+Status: **draft plan, nothing built yet.** Drafted 2026-12-18 with Claude Code at the
+sponsor's (@nymble) request.
 
 ## Summary
 
